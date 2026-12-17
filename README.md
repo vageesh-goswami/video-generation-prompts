@@ -11,6 +11,8 @@
 
 Copy a prompt into your video generator. If it offers duration and aspect ratio controls, set them to the values above each prompt. For image-to-video, use a reference that matches the opening frame and focus the prompt on what moves.
 
+For longer videos, see the [Video Prompt Agent Guide](Video%20Prompt%20Agent%20Guide.md) for timed clips, character continuity and examples in three styles.
+
 ## Make your own
 
 ```text
